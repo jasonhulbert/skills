@@ -1,7 +1,6 @@
 ---
 name: spec
 description: Use this skill when the user invokes it to turn the current conversation, vision, and decisions into an implementation brief. No interview, just synthesis of what you've already discussed.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

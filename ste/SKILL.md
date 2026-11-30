@@ -1,7 +1,6 @@
 ---
 name: ste
 description: The user will invoke this skill when they would like your response generated using STE-inspired (Standard Technical English) structure and grammatical controls that make text easier to read and understand.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

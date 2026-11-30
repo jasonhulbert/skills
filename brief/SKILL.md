@@ -1,7 +1,6 @@
 ---
 name: brief
 description: Keep replies short and focused for the rest of this chat when the user invokes brief mode.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

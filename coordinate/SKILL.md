@@ -1,7 +1,6 @@
 ---
 name: coordinate
 description: Organize work across milestones or owners, prepare assignments, or execute a requested ticket set.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

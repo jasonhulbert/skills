@@ -1,7 +1,6 @@
 ---
 name: shape
 description: Settle consequential choices before or during a project, or write or revise an implementation brief.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

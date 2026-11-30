@@ -1,7 +1,6 @@
 ---
 name: rundown
 description: Use when the user invokes this skill to get a plain-language overview of what was merged or deployed across one or more GitHub repositories within a timeframe.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

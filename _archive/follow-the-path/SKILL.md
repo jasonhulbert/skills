@@ -1,7 +1,6 @@
 ---
 name: follow-the-path
 description: User-invoked workflow for resolving consequential decisions for an idea or a defined scope of work through focused questions and a grounded decision outline. Invoke with $follow-the-path at shallow, standard, or deep depth.
-disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---
