@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shape"
+  short_description: "Settle a decision or prepare a brief for handoff"
+policy:
+  allow_implicit_invocation: false

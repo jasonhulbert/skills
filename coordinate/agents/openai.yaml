@@ -1,0 +1,5 @@
+interface:
+  display_name: "Coordinate"
+  short_description: "Plan milestones or coordinate delivery across runs"
+policy:
+  allow_implicit_invocation: false

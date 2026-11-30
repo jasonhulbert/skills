@@ -1,5 +1,0 @@
-interface:
-  display_name: "Follow the Path"
-  short_description: "Resolve decisions for an idea or a defined scope of work"
-policy:
-  allow_implicit_invocation: false
