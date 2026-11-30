@@ -1,8 +1,7 @@
 ---
 name: technical-research
 description: Research current technical options, compare them against the user's requirements, and recommend a solution with evidence, tradeoffs, and clear next steps.
-x-anthropic:
-  disable-model-invocation: true
+disable-model-invocation: true
 ---
 
 # Technical Research

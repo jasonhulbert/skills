@@ -1,8 +1,7 @@
 ---
 name: vision
 description: Ground a rough idea in its circumstances and capture the opportunity in a short vision.
-x-anthropic:
-  disable-model-invocation: true
+disable-model-invocation: true
 ---
 
 # Vision
