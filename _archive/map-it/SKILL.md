@@ -1,8 +1,7 @@
 ---
 name: map-it
 description: The user will invoke this skill to map a large vision into bounded milestones, revise an existing map when requirements or findings change, or add work discovered during a milestone.
-x-anthropic:
-  disable-model-invocation: true
+disable-model-invocation: true
 ---
 
 # Map It

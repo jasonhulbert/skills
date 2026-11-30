@@ -51,6 +51,7 @@ Keep the owner's outcome and examples where they were agreed. Link to the origin
 | Skill | Purpose |
 | --- | --- |
 | `blueprint-diagram` | Build interactive isometric diagrams in a blueprint style for systems, workflows, and event flows. |
+| `brief` | Keep replies short for the rest of the chat. Ask for detail on any point or say “brief mode off.” |
 | `handoff` | Compress the current conversation into a document another agent can pick up. |
 | `investigate-bug` | Find a bug's root cause and propose a fix. Waits for approval before changing code. |
 | `obsidian-cli` | Use the Obsidian CLI when the Obsidian MCP server is unavailable or lacks an operation. |

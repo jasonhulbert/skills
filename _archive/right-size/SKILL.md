@@ -1,8 +1,7 @@
 ---
 name: right-size
 description: Use this skill when the user invokes it to assess whether a task or work item is sufficiently defined and contextually bounded for one agent to execute and verify within a single conservative context window based on context fit rather than time or effort.
-x-anthropic:
-  disable-model-invocation: true
+disable-model-invocation: true
 ---
 
 # Right-size a work item
