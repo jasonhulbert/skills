@@ -1,6 +1,6 @@
 # Skills
 
-Personal agent skills for Claude Code and Codex. Each directory is one skill. Install a skill by linking its repository directory directly into `~/.claude/skills` for Claude Code and `~/.agents/skills` for Codex.
+Personal agent skills for Claude Code and Codex. Each active skill has its own top-level directory. Retired skills are preserved in [_archive](_archive/). Install a skill by linking its repository directory directly into `~/.claude/skills` for Claude Code and `~/.agents/skills` for Codex.
 
 The three planning and delivery skills are explicitly invoked. Use `$vision`, `$shape`, or `$coordinate` in Codex and `/vision`, `/shape`, or `/coordinate` in Claude Code.
 
