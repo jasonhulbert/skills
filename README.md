@@ -27,7 +27,7 @@ Start with what you want to accomplish. The same skills apply to a project start
 | --- | --- |
 | `$vision` Two crew leads say they use paper where there’s no signal. They need to pass observations to the next shift. Help me put the idea into words. | A vision you can park or build from. “A crew can record what it sees offline and trust that the next shift can recover it at base.” |
 | `$coordinate` We have an empty repo, one field device, and a crew lead willing to try it. What should we build first? | A short map. First, record one observation offline and recover it after restarting the device. Later, let the next shift retrieve it at base. |
-| Build the first milestone. Try the restart with the crew lead and tell me what happens. | A trial finding in chat. The entry survives, but the lead reads “Saved” as “the next shift can see it.” |
+| Build the first milestone. Try the restart with the crew lead and tell me what happens. | The agent opens with “I’ll verify offline recovery by saving an entry, restarting the device offline, and comparing the recovered text.” It proceeds and reports the finding: the entry survives, but the lead reads “Saved” as “the next shift can see it.” |
 | `$shape` Given that finding, what should “Saved” promise? | An agreed distinction to keep in the map. “On this device” means the entry survives a restart. “Available at base” means the next shift can retrieve it. |
 
 Give that decision back to the implementer in the same chat: “Build the handoff for one observation. Show ‘On this device’ while offline. Show ‘Available at base’ only when the next shift can retrieve it.” The trial changed what counts as a working handoff. If the entry had disappeared on restart, reliable local storage would still be the next milestone.
@@ -36,8 +36,10 @@ Give that decision back to the implementer in the same chat: “Build the handof
 
 “Fix duplicate invoices on retry” can start with a reproduction. Suppose the agent discovers that an intentional second invoice can have the same customer and amount. It checks the contract for a way to distinguish a retry. If existing clients supply no identifier, silently choosing a rule could discard legitimate invoices. The agent explains the choice and its consequences, then waits on that part of the fix. Once the owner answers, it resumes from the reproduction and verifies both cases.
 
-Either person can raise the decision in the same chat. A skill invocation is optional. For a new installation, include the following rule in the standing Codex and Claude instructions so it also applies to direct requests.
+Either person can raise the decision in the same chat. A skill invocation is optional. For a new installation, include these rules in the standing Codex and Claude instructions so they also apply to direct requests.
 
+> Before implementing, briefly tell the owner the intended outcome and how you will verify it. For a large effort, give the overall aim and the check for the next authorized milestone. A sentence in chat is enough. If a ticket or milestone already states both, point to it. Proceed with authorized work immediately without waiting for approval of the statement. Adapt the check as you learn and report what you observed against the stated outcome.
+>
 > During implementation, check existing decisions, contracts, and evidence before asking about an ambiguity. Use judgment for routine choices. If you or the owner identifies an unresolved choice that changes the intended behavior, scope, compatibility, or an irreversible outcome, pause the affected work. Explain the finding and the practical consequences of the options. Recommend one when the evidence supports it. Preserve valid changes and verification evidence. Continue independent work within scope. Once the owner answers, resume the original task in the same conversation and verify the result unless the owner asks to stop.
 
 ### Carrying intent between runs
