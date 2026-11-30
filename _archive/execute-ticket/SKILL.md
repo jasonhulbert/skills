@@ -1,6 +1,7 @@
 ---
 name: execute-ticket
 description: Use when the user invokes this skill to implement and verify one ready, right-sized ticket in a codebase.
+disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

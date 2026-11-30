@@ -1,6 +1,7 @@
 ---
 name: wat
 description: The user will invoke this skill when they want a response, idea or subject clarified.
+disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---

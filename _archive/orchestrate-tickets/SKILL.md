@@ -1,6 +1,7 @@
 ---
 name: orchestrate-tickets
 description: Use when the user invokes this skill to execute an approved ticket manifest autonomously by sequencing dependencies, delegating every ticket to subagents, and independently validating completion.
+disable-model-invocation: true
 x-anthropic:
   disable-model-invocation: true
 ---
