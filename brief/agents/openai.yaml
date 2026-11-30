@@ -1,0 +1,5 @@
+interface:
+  display_name: "Brief"
+  short_description: "Keep replies short for the rest of this chat"
+policy:
+  allow_implicit_invocation: false
