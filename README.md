@@ -10,6 +10,8 @@ Start with what you want to accomplish. The same skills apply to a project start
 
 ### Choosing a Flow
 
+See the [usage guide](USAGE.md) for prompts you can copy, including how to go from a brief to a verified first milestone in an empty directory.
+
 | What you need now | Where to start | Where you can stop |
 | --- | --- | --- |
 | Fix or build something you can already describe | Give the implementer the request directly. | The intended user can use the result and the agent has checked it. |
