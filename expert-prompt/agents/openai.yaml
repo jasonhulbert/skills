@@ -1,0 +1,5 @@
+interface:
+  display_name: "Expert Prompt"
+  short_description: "Write an expert’s prompt for your goal, then carry it out"
+policy:
+  allow_implicit_invocation: false

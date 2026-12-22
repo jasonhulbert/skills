@@ -46,6 +46,7 @@ Use [handoff](handoff/SKILL.md) when another agent needs to pick up the work. In
 | --- | --- |
 | `blueprint-diagram` | Build interactive isometric diagrams in a blueprint style for systems, workflows, and event flows. |
 | `brief` | Keep replies short for the rest of the chat. Ask for detail on any point or say “brief mode off.” |
+| `expert-prompt` | Write a short prompt from a named expert’s perspective, compare approaches, and carry out the best one. |
 | `handoff` | Compress the current conversation into a document another agent can pick up. |
 | `investigate-bug` | Find a bug's root cause and propose a fix. Waits for approval before changing code. |
 | `rundown` | Summarize in plain language what was merged or deployed across one or more repositories in a timeframe. |
