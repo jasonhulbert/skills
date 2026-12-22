@@ -1,8 +1,8 @@
 # Skills
 
-Personal agent skills for Claude Code and Codex. Each active skill has its own top-level directory. Retired skills are preserved in [_archive](_archive/). Install a skill by linking its repository directory directly into `~/.claude/skills` for Claude Code and `~/.agents/skills` for Codex.
+Personal agent skills for Claude Code and Codex. Each active skill has its own top-level directory. Archived skills are in [_archive](_archive/). Install a skill by linking its repository directory directly into `~/.claude/skills` for Claude Code and `~/.agents/skills` for Codex.
 
-The three planning and delivery skills are explicitly invoked. Use `$vision`, `$shape`, or `$coordinate` in Codex and `/vision`, `/shape`, or `/coordinate` in Claude Code.
+Invoke the planning skills explicitly. Use `$vision` or `$shape` in Codex and `/vision` or `/shape` in Claude Code.
 
 ## Planning and Delivery
 
@@ -15,22 +15,16 @@ Start with what you want to accomplish. The same skills apply to a project start
 | Fix or build something you can already describe | Give the implementer the request directly. | The intended user can use the result and the agent has checked it. |
 | Capture a rough opportunity | Use [vision](vision/SKILL.md) to test the premise against the circumstances and sharpen the wording. | A short passage you can park in your notes or backlog. |
 | Settle a product choice or brief another implementer | Use [shape](shape/SKILL.md) with the question, a vision, or what you have learned so far. | An answer in chat, or a concise brief if the work changes hands. |
-| Organize work across milestones, runs, or owners | Use [coordinate](coordinate/SKILL.md) to choose the next verifiable outcome. Specify whether you want a plan, assignments, or delegated execution. | The requested plan or handoff, or the verified result when execution was requested. |
-
-**Running a large effort.** Keep the overall outcome and the dependencies between teams visible. Give detail to the work people can take on now. Revisit the map after each milestone using what worked, what failed, and what that means for the next investment. For a broad refactor, evidence that old and new clients can coexist may determine when other teams can start migrating.
-
-**Milestone feedback.** The agent handles routine checks as it works. A completed milestone is a good time to show you the result and ask for feedback that could guide later work. While you consider it, the agent continues authorized work your answer wouldn’t change. It pauses only the work that depends on your decision.
 
 ### Walkthrough: a field notebook from scratch
 
 | What you give the agent | What you capture |
 | --- | --- |
 | `$vision` Two crew leads say they use paper where there’s no signal. They need to pass observations to the next shift. Help me put the idea into words. | A vision you can park or build from. “A crew can record what it sees offline and trust that the next shift can recover it at base.” |
-| `$coordinate` We have an empty repo, one field device, and a crew lead willing to try it. What should we build first? | A short map. First, record one observation offline and recover it after restarting the device. Later, let the next shift retrieve it at base. |
-| Build the first milestone. Try the restart with the crew lead and tell me what happens. | The agent opens with “I’ll verify offline recovery by saving an entry, restarting the device offline, and comparing the recovered text.” It proceeds and reports the finding: the entry survives, but the lead reads “Saved” as “the next shift can see it.” |
-| `$shape` Given that finding, what should “Saved” promise? | An agreed distinction to keep in the map. “On this device” means the entry survives a restart. “Available at base” means the next shift can retrieve it. |
+| Build an offline notebook in this empty repo. Try it with the crew lead on our field device. Check that an observation survives a restart. | The agent saves an observation, restarts the device offline, and confirms that the text matches. The crew lead reads “Saved” as “the next shift can see it.” |
+| `$shape` Given that finding, what should “Saved” promise? | “On this device” means the entry survives a restart. “Available at base” means the next shift can retrieve it. |
 
-Give that decision back to the implementer in the same chat: “Build the handoff for one observation. Show ‘On this device’ while offline. Show ‘Available at base’ only when the next shift can retrieve it.” The trial changed what counts as a working handoff. If the entry had disappeared on restart, reliable local storage would still be the next milestone.
+Give that decision back to the implementer in the same chat: “Build the handoff for one observation. Show ‘On this device’ while offline. Show ‘Available at base’ only when the next shift can retrieve it.” The trial changed what counts as a working handoff. If the entry had disappeared on restart, the agent would need to fix local storage first.
 
 ### A decision during a direct fix
 
@@ -44,7 +38,7 @@ Either person can raise the decision in the same chat. A skill invocation is opt
 
 ### Carrying intent between runs
 
-Keep the owner's outcome and examples where they were agreed. Link to the original passage when the next worker can read it. Otherwise carry the essential wording into the handoff. Add a brief when someone needs one, and tickets when separate owners or runs need assignments. Within a ticket set, the manifest carries shared intent and names who checks the combined result.
+Use [handoff](handoff/SKILL.md) when another agent needs to pick up the work. Include the agreed outcome, examples, and what you verified. Link to the original discussion if the next agent can read it.
 
 ## Other Skills
 
@@ -54,7 +48,6 @@ Keep the owner's outcome and examples where they were agreed. Link to the origin
 | `brief` | Keep replies short for the rest of the chat. Ask for detail on any point or say “brief mode off.” |
 | `handoff` | Compress the current conversation into a document another agent can pick up. |
 | `investigate-bug` | Find a bug's root cause and propose a fix. Waits for approval before changing code. |
-| `obsidian-cli` | Use the Obsidian CLI when the Obsidian MCP server is unavailable or lacks an operation. |
 | `rundown` | Summarize in plain language what was merged or deployed across one or more repositories in a timeframe. |
 | `ste` | Write a response with Standard Technical English structure and grammar controls. |
 | `take-stock` | Summarize the current state of work without changing it. |
